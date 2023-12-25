@@ -1,6 +1,6 @@
 # fredhopp
 Houdini package folder containing otls, scripts, etc...  
->[Sidefx documentation about packages](https://www.sidefx.com/docs/houdini/ref/plugins.html)
+>[Houdini Packages documentation](https://www.sidefx.com/docs/houdini/ref/plugins.html)
 ## otls
 ### Add Tracker
 Given an animated camera with an image sequence as background image, this tool allows to add 3D points to a scene by placing two 2d trackers at different frames.
@@ -14,9 +14,16 @@ Given an animated camera with an image sequence as background image, this tool a
 7. You can use the playbar to go to another frame, or press and hold 'K'. You will see a frame appear around the viewport, indicating you are in "Scrub mode". While in "Scrub mode", Left Click and Drag will scrub the timeline (maya style). The cursor will change to:
    - brown: if the current frame hits the first or last frame of the playback range
    - green: if the current frame already contains a 2D tracker
+ The idea is to help keep your focus on the image and not lose sight of a particular feature.
 8. Once 2 trackers are placed, a 3D position is guessed. Scrubbing the timeline will zoom and center the view around that point, allowing you to check for accuracy (placement of your 2 trackers or quality of camera track)
-9. You can go back to the frames where the trackers were placed and 
+9. You can go back to the frames where the trackers are placed and edit them, or press 'Ctrl+Backspace' to delete the trackers altogether and start over.
+10. If you're happy with the 3D prediction, press 'Ctrl+Enter' to create a 3D point. The point 3D coordinates are added to the multiparm, along with a label. 
+11. Keep creating track and points.
+12. It is a good idea to fill in the labels right away. To help you with that, check the point's 'View Lock' parameter and scrub the timeline to identify what is what.
+>Options:  
+>
+>- Depending how your viewport's colorspace is set up, you can adjust the gamma parameter of the trackers. 
+>- You can adjust tracker and point colors.
+>- Depending on your plates's resolution, it can be useful to adjust the 'Zoom' level for the 2D trackers.  
 
-
-
----
+![workflow](https://github.com/ltdrdata/ComfyUI-extension-tutorials/raw/Main/ComfyUI-Impact-Pack/images/batching-detailer.png)
