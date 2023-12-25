@@ -26,5 +26,6 @@ Given an animated camera with an image sequence as background image, this tool a
 >- You can adjust tracker and point colors.
 >- Depending on your plates's resolution, it can be useful to adjust the 'Zoom' level for the 2D trackers.  
 
-![2023-12-24_20h32_57](https://github.com/fredhopp/Houdini/assets/68558444/e9ab513e-b33d-4201-9d63-d6c05d7487a8)
-
+<video width="320" height="240" controls>
+  <source src="wikiSupportFiles/231223-HoudiniTools-AddTracker-01.mp4" type="video/mp4">
+</video>
