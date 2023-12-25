@@ -27,4 +27,7 @@ Given an animated camera with an image sequence as background image, this tool a
 >- You can adjust tracker and point colors.
 >- Depending on your plates's resolution, it can be useful to adjust the 'Zoom' level for the 2D trackers.  
 
-![Screenshot1](wikiSupportFiles/AddTracker_ScreenShot_01.png)
+View locked on 2D trackers prediction:
+![Screenshot1](wikiSupportFiles/2023-12-24_23h38_18.png)
+View locked on 3D Point:
+![Screenshot1](wikiSupportFiles/2023-12-24_23h39_04.png)
