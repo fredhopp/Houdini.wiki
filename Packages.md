@@ -19,13 +19,10 @@ Given an animated camera with an image sequence as background image, this tool a
 9. You can go back to the frames where the trackers are placed and edit them, or press 'Ctrl+Backspace' to delete the trackers altogether and start over.
 10. If you're happy with the 3D prediction, press 'Ctrl+Enter' to create a 3D point. The point 3D coordinates are added to the multiparm, along with a label. 
 11. Keep creating track and points.
-12. It is a good idea to fill in the labels right away. To help you with that, check the point's 'View Lock' parameter and scrub the timeline to identify what is what.
+12. It is a good idea to fill in the labels right away. To help you with that, check the point's 'View Lock' parameter and scrub the timeline to identify what is what.  
+
 >Options:  
 >
 >- Depending how your viewport's colorspace is set up, you can adjust the gamma parameter of the trackers. 
 >- You can adjust tracker and point colors.
 >- Depending on your plates's resolution, it can be useful to adjust the 'Zoom' level for the 2D trackers.  
-
-<video width="320" height="240" controls>
-  <source src="wikiSupportFiles/231223-HoudiniTools-AddTracker-01.mp4" type="video/mp4">
-</video>
