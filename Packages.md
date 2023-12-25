@@ -1,6 +1,6 @@
 # fredhopp
-Houdini package folder containing otls, scripts, etc...
-https://www.sidefx.com/docs/houdini/ref/plugins.html
+Houdini package folder containing otls, scripts, etc...  
+>[Sidefx documentation about packages](https://www.sidefx.com/docs/houdini/ref/plugins.html)
 ## otls
 ### Add Tracker
 Given an animated camera with an image sequence as background image, this tool allows to add 3D points to a scene by placing two 2d trackers at different frames.
@@ -16,3 +16,7 @@ Given an animated camera with an image sequence as background image, this tool a
    - green: if the current frame already contains a 2D tracker
 8. Once 2 trackers are placed, a 3D position is guessed. Scrubbing the timeline will zoom and center the view around that point, allowing you to check for accuracy (placement of your 2 trackers or quality of camera track)
 9. You can go back to the frames where the trackers were placed and 
+
+
+
+---
