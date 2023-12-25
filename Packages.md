@@ -24,6 +24,4 @@ Given an animated camera with an image sequence as background image, this tool a
 >
 >- Depending how your viewport's colorspace is set up, you can adjust the gamma parameter of the trackers. 
 >- You can adjust tracker and point colors.
->- Depending on your plates's resolution, it can be useful to adjust the 'Zoom' level for the 2D trackers.  
-
-<video width="630" height="300" src="https://github.com/fredhopp/Houdini/blob/main/wikiSupportFiles/231223%20-%20Houdini%20Tools%20-%20Add%20Tracker%20-%2001.mp4"></video>
+>- Depending on your plate's resolution, it can be useful to adjust the 'Zoom' level for the 2D trackers.  
