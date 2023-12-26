@@ -30,11 +30,11 @@ Given an animated camera with an image sequence as background image, this tool a
 >Notes:  
 >
 >- If the tool or tracker preview gets stuck, simply hit 'ESC' to exit and hit 'Enter' again.
->- Tested on Houdini v19.5.773 and v20.0.547 (H20 version prior to v20.0.547 make the tool unusable due to a bug in the drawing of background images)
-  ---
-View locked on 2D trackers prediction:
+>- Tested on Houdini v19.5.773 and v20.0.547 (H20 version prior to v20.0.547 make the tool unusable due to a bug in the drawing of background images)  
+
+View locked on 2D trackers prediction:  
 ![Screenshot1](wikiSupportFiles/2023-12-24_23h38_18.png)
-View locked on 3D Point:
+View locked on 3D Point:  
 ![Screenshot1](wikiSupportFiles/2023-12-24_23h39_04.png)
----
-<video src='https://drive.google.com/file/d/1EHc0ymPuTFM5rXej4Cci6V9xpY91CxBM/preview' width=960> </video>
+
+<video src='https://drive.google.com/uc?export=download&id=1EHc0ymPuTFM5rXej4Cci6V9xpY91CxBM' width=960> </video>
