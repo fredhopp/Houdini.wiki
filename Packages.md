@@ -18,7 +18,7 @@ Given an animated camera with an image sequence as background image, this tool a
 8. Once 2 trackers are placed, a 3D position is guessed. Scrubbing the timeline will zoom and center the view around that point, allowing you to check for accuracy (placement of your 2 trackers or quality of camera track)
 9. You can go back to the frames where the trackers are placed and edit them, or press 'Ctrl+Backspace' to delete the trackers altogether and start over.
 10. If you're happy with the 3D prediction, press 'Ctrl+Enter' to create a 3D point. The point 3D coordinates are added to the multiparm, along with a label. 
-11. Keep creating track and points.
+11. Keep creating trackers and points.
 12. It is a good idea to fill in the labels right away. To help you with that, check the point's 'View Lock' parameter and scrub the timeline to identify what is what.  A "Hint" will indicate of you have a 3D point selectex for 'View Lock' or if it is using the current tracker prediction (as seen in screen shots below).  
 
 >Options:  
