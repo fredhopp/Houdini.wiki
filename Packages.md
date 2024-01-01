@@ -32,5 +32,5 @@ Given an animated camera with an image sequence as background image, this tool a
 >- If the tool or tracker preview gets stuck, simply hit 'ESC' to exit and hit 'Enter' again.
 >- Tested on Houdini v19.5.773 and v20.0.547 (H20 version prior to v20.0.547 make the tool unusable due to a bug in the drawing of background images)  
 
-Tool Demo:
+Tool Demo:  
 [<img src='wikiSupportFiles/2023-12-31_17h23_54.png' width="600">](https://www.youtube.com/embed/sFpzfqC5jdg)
