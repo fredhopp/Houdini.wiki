@@ -1,4 +1,4 @@
-# fredhopp
+# flipflop
 Houdini package folder containing otls, scripts, etc...  
 >[Houdini Packages documentation](https://www.sidefx.com/docs/houdini/ref/plugins.html)
 ## otls
@@ -19,7 +19,7 @@ Given an animated camera with an image sequence as background image, this tool a
 9. You can go back to the frames where the trackers are placed and edit them, or press 'Ctrl+Backspace' to delete the trackers altogether and start over.
 10. If you're happy with the 3D prediction, press 'Ctrl+Enter' to create a 3D point. The point 3D coordinates are added to the multiparm, along with a label. 
 11. Keep creating trackers and points.
-12. It is a good idea to fill in the labels right away. To help you with that, check the point's 'View Lock' parameter and scrub the timeline to identify what is what.  A "Hint" will indicate of you have a 3D point selectex for 'View Lock' or if it is using the current tracker prediction (as seen in screen shots below).  
+12. It is a good idea to fill in the labels right away. To help you with that, check the point's 'View Lock' parameter and scrub the timeline to identify what is what.  A "Hint" will indicate of you have a 3D point selectex for 'View Lock' or if it is using the current tracker prediction.  
 
 >Options:  
 >
@@ -32,12 +32,5 @@ Given an animated camera with an image sequence as background image, this tool a
 >- If the tool or tracker preview gets stuck, simply hit 'ESC' to exit and hit 'Enter' again.
 >- Tested on Houdini v19.5.773 and v20.0.547 (H20 version prior to v20.0.547 make the tool unusable due to a bug in the drawing of background images)  
 
-View locked on 2D trackers prediction:  
-![Screenshot1](wikiSupportFiles/2023-12-24_23h38_18.png)  
-
-View locked on 3D Point:  
-![Screenshot1](wikiSupportFiles/2023-12-24_23h39_04.png)  
-
 Tool Demo:
-*(Not working: what's the correct way to link google drive videos on github?)*
-<video src='https://drive.google.com/uc?id=1EHc0ymPuTFM5rXej4Cci6V9xpY91CxBM' width=960 controls></video>
+[<img src='wikiSupportFiles/2023-12-31_17h23_54.png' width="600">](https://www.youtube.com/embed/sFpzfqC5jdg)
